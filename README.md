@@ -1,12 +1,14 @@
 # Digital-Recreation-of-Ricochet-Robots-University-Project
-This repository exists to show off some of the project I worked on for my portfolio.
+This repository exists to show off some of a project I worked on with a group for one of my university courses.
 
 **Note:** Source code for this project is withheld per course guidelines set by my professor.
 
 ## Overview
 This project creates a digital version of a board game called Ricochet Robots where players race to guide a colored robot to its matching colored target destination within a grid based environment.
 
-## My Implementations
+## My Primary Responsibilities
+
+### Implementing the search algorithm used for the computer-player's path-finding from the chosen target and its color-matched robot.
 
 ## Screenshots
 
