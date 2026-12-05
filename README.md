@@ -30,7 +30,8 @@ board model, board UI, turn-taking logic,computer-player bid timers, and multipl
 
 ### 2
 
-## Language and Framework
+## Language and Library
+This project was coded entirely in Java and uses the Java Swing library to implement in GUI's.
 
 ## Disclaimer: 
 This project was created solely for educational purposes as part of a university assignment and is non-commercial. It is based on the board game Ricochet Robots, designed by Alex Randolph and publiched by Rio Grande Games and ABACUSSPIELE.
