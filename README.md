@@ -8,7 +8,7 @@ This project creates a digital version of a board game called Ricochet Robots wh
 
 ## My Primary Responsibilities
 
-### Implementing the search algorithm used for the computer-player's path-finding from the chosen target and its color-matched robot.
+### 1) Implementing the search algorithm used for the computer-player's path-finding from the chosen target and its color-matched robot.
 
 ## Screenshots
 
