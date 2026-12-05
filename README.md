@@ -32,4 +32,5 @@ board model, board UI, turn-taking logic,computer-player bid timers, and multipl
 
 ## Language and Framework
 
-Disclaimer: This project was created solely for educational purposes as part of a university assignment and is non-commercial. It is based on the board game Ricochet Robots, designed by Alex Randolph and publiched by Rio Grande Games and ABACUSSPIELE.
+## Disclaimer: 
+This project was created solely for educational purposes as part of a university assignment and is non-commercial. It is based on the board game Ricochet Robots, designed by Alex Randolph and publiched by Rio Grande Games and ABACUSSPIELE.
