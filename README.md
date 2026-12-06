@@ -1,5 +1,4 @@
 # Digital-Recreation-of-Ricochet-Robots-University-Project
-This repository exists to show off a project I worked on with a small group for one of my university courses.
 
 **Note:** The source code for this project is withheld per course guidelines set by my professor.
 
@@ -19,7 +18,7 @@ This project creates a digital version of a board game called Ricochet Robots wh
 ### 1) Implementing the search algorithm used for the computer-player's path-finding - from the chosen target to its color-matched robot.
 I chose to implement an IDDFS (iterative deepening depth first search) algorithm for our computer player's path-finding needs. I wanted to use an algorithm that could be manipulated by different variables (depth level, found number of paths, number of states searched) so I could adapt and choose different values during my testing to ensure paths were actually being found but at the same time not freezing up the system from running a search that takes far too long. Also, with using DFS there is no guarantee that the "optimal" path will be found, allowing players to have a more balanced gameplay experience.        
 ### 2) Implementing the computer-player's decision making logic for choosing a path.
-For the "Easy" computer player, the search algorithm would generate a list of up to 30 paths and then one of those paths would be randomly selected as that computer player's chosen path.
+For the "Easy" computer player, the search algorithm would generate a list of up to 30 paths and then one of those paths would be randomly selected as that computer player's chosen path.  
 For the "Hard" computer player, the search algorithm would generate the same 30 paths as the Easy computer player, sort the paths from shortest to longest, and select the shortest found path as the chosen path.
 ### 3) Implementing the Help button and Help Menu display.
 I added a simple "Help" JButton to the game play GUI that upon being clicked: pauses the game and the countdown, replaces the game board with a "How to Play" instruction JPanel, and changes the "Help" JButton label to "Close Help". Pressing "Close Help" restores the game board, resumes the countdown, and changes the label back to "Help".
