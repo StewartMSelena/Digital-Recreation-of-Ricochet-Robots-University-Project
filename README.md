@@ -5,9 +5,9 @@
 ## Team & Credits
 ### This project was built collaboratively. Thank you to my teammates for all their hard work toward this project! 
 
- * [@LukeBatten17](https://github.com) - Robot, target chip, and diagonal wall visual assets; save game & load game functionality and display; end game notifications, prompts, and display; complex board movement; testing; GUI creations and completions; MVC architecture initialization; core game logic across numerous classes; and more!
- * [@StrawhatJaden](https://github.com) - Bidding rule enforcement; bidding UI; computer player path implementation; path display for demonstration gamestage UI
- * [@tasfiqurr](https://github.com) - Robot model; user display prompts; pause & settings menus; player model updates
+ * [@LukeBatten17](https://github.com/LukeBatten17) - Robot, target chip, and diagonal wall visual assets; save game & load game functionality and display; end game notifications, prompts, and display; complex board movement; testing; GUI creations and completions; MVC architecture initialization; core game logic across numerous classes; and more!
+ * [@StrawhatJaden](https://github.com/StrawhatJaden) - Bidding rule enforcement; bidding UI; computer player path implementation; path display for demonstration gamestage UI
+ * [@tasfiqurr](https://github.com/tasfiqurr) - Robot model; user display prompts; pause & settings menus; player model updates
 
 
 ## Overview
